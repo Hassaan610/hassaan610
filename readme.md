@@ -3,9 +3,9 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=I+build+systems+that+replace+duct-taped+workflows;Laravel+%2F+WordPress+%2F+AI+Integration;Technical+Team+Lead+%40+Esco+Logics;50%2B+projects+shipped+across+US%2C+UK+and+Middle+East)](https://github.com/Hassaan610)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=800&lines=I+build+systems+that+replace+duct-taped+workflows;50%2B+projects+across+the+US%2C+UK+%26+Middle+East;Zero-downtime+migrations.+Zero+drama.;AI+integrations+that+feel+native%2C+not+bolted+on)](https://github.com/Hassaan610)
 
-**Technical Team Lead @ Esco Logics** &nbsp;·&nbsp; **Part-time Engineer @ Rocket Epos (UK)** &nbsp;·&nbsp; **Open to freelance** &nbsp;·&nbsp; Pakistan 🇵🇰
+**Technical Team Lead @ Esco Logics** &nbsp;·&nbsp; **Part-time Engineer @ Rocket Epos (UK)** &nbsp;·&nbsp; **Open to freelance** &nbsp;·&nbsp; **Pakistan 🇵🇰**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hassaan-anwar)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hassaan.anwar.dev@gmail.com)
@@ -15,19 +15,19 @@
 
 ---
 
-## 🧭 What I actually do
+## What I actually do
 
 Off-the-shelf software fits most businesses until it doesn't. **I get called in after that point.**
 
 The work ranges from Laravel CRMs built around a specific team's operations, to WordPress platforms handling real transaction volume, to AI integrations that put LLM capabilities into a product without making it weird. I've delivered **50+ projects** for clients across the **US, UK, and Middle East** — most of them came with a problem that Jira boards and plugin marketplaces couldn't solve.
 
-- 🏢 Full-time: leading a cross-functional team of 8 at **Esco Logics**, building scalable Laravel applications
+- Full-time: leading a cross-functional team at **Esco Logics**, building scalable applications & AI Chatbots
 - 🇬🇧 Nights & weekends: contract engineering on the POS and food ordering system at **Rocket Epos**
-- 🤝 A small number of **freelance builds** each year, so each one gets proper attention
+- A small number of **freelance builds** each year, so each one gets proper attention
 
 ---
 
-## 🛠️ The stack
+## The stack
 
 <div align="center">
 
@@ -64,7 +64,7 @@ The work ranges from Laravel CRMs built around a specific team's operations, to 
 
 ---
 
-## 🚀 Projects worth looking at
+## Projects worth looking at
 
 **[FiveExperts.com](https://fiveexperts.com)** — Expert consultation marketplace
 Stripe subscription migration with zero downtime, timezone-aware scheduling, Zoom integration, encrypted in-app chat, and admin analytics. Built solo.
@@ -83,7 +83,7 @@ Generates personalized card messages based on context input. Prompt-engineered f
 
 ---
 
-## 📈 GitHub stats
+## GitHub stats
 
 Most client work lives in private repos or client-owned organizations, so the public numbers here don't reflect actual output. The projects section above is a better picture.
 
@@ -117,7 +117,7 @@ then swap the domain below and uncomment:
 
 ---
 
-## ⚙️ How I work
+## How I work
 
 **I scope before I build.** Most projects fail because the requirements were vague and nobody pushed back early enough. I ask the uncomfortable questions upfront so there are no surprises at week 6.
 
@@ -127,16 +127,16 @@ then swap the domain below and uncomment:
 
 ---
 
-## 📌 Currently
+## Currently
 
-- 👥 Leading a team of 8 at Esco Logics building Laravel applications for enterprise clients
-- 🍔 Part-time engineering on the POS and food ordering system at Rocket Epos (UK)
-- 🤖 Open to freelance: custom Laravel builds, WordPress platforms, LLM integrations, and AI-powered workflow automation
-- 🌱 Building in public more — this README is a start
+- Leading a team at Esco Logics building AI Chatbots & Laravel applications for enterprise clients
+- Part-time engineering on the POS and food ordering system at Rocket Epos (UK)
+- Open to freelance: custom Laravel builds, WordPress platforms, LLM integrations, and AI-powered workflow automation
+- Building in public more
 
 ---
 
-## 📬 Reach out
+## Reach out
 
 The fastest way to get a response is LinkedIn DM or email.
 
