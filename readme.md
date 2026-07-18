@@ -3,7 +3,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=800&lines=I+build+systems+that+replace+duct-taped+workflows;50%2B+projects+across+the+US%2C+UK+%26+Middle+East;Zero-downtime+migrations.+Zero+drama.;AI+integrations+that+feel+native%2C+not+bolted+on)](https://github.com/Hassaan610)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=800&lines=Technical+Team+Lead+%26+Full-Stack+Engineer;Laravel+%C2%B7+WordPress+%C2%B7+AI+Integration;Building+scalable+Laravel+apps+%26+AI+chatbots;50%2B+projects+delivered+across+US%2C+UK+%26+Middle+East)](https://github.com/Hassaan610)
 
 **Technical Team Lead @ Esco Logics** &nbsp;·&nbsp; **Part-time Engineer @ Rocket Epos (UK)** &nbsp;·&nbsp; **Open to freelance** &nbsp;·&nbsp; **Pakistan 🇵🇰**
 
