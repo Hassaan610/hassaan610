@@ -85,9 +85,20 @@ Most client work lives in private repos or client-owned organizations - so the p
 
 <div align="center">
 
+![GitHub Streak](https://streak-stats.demolab.com?user=Hassaan610&theme=tokyonight&hide_border=true)
+
+![Contribution Graph](https://ghchart.rshah.org/6366f1/Hassaan610)
+
+<!--
+The github-readme-stats public instance is paused (DEPLOYMENT_PAUSED as of Jul 2026).
+To restore the stats + top-languages cards, deploy your own instance
+(https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own),
+then swap the domain below and uncomment:
+
 ![Hassaan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Hassaan610&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 &nbsp;&nbsp;
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hassaan610&layout=compact&theme=tokyonight&hide_border=true&langs_count=6)
+-->
 
 </div>
 
